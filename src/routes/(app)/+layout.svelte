@@ -379,6 +379,8 @@
 <SettingsModal bind:show={$showSettings} />
 <ChangelogModal bind:show={$showChangelog} />
 
+<!-- 新版本现已发布 更新来获得最新功能与改进 的描述弹框 -->
+<!--
 {#if version && compareVersion(version.latest, version.current) && ($settings?.showUpdateToast ?? true)}
 	<div class=" absolute bottom-8 right-8 z-50" in:fade={{ duration: 100 }}>
 		<UpdateInfoToast
@@ -390,6 +392,8 @@
 		/>
 	</div>
 {/if}
+-->
+
 
 {#if $user}
 	<div class="app relative">
