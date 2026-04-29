@@ -87,6 +87,8 @@
 
 		<div class=" flex max-w-full w-full mx-auto px-1.5 md:px-2 pt-0.5 bg-transparent">
 			<div class="flex items-center w-full max-w-full">
+				<!-- 注释掉汉堡左上角图标 -->
+				{#if false}
 				{#if $mobile && !$showSidebar}
 					<div
 						class="-translate-x-0.5 mr-1 mt-1 self-start flex flex-none items-center text-gray-600 dark:text-gray-400"
@@ -104,6 +106,7 @@
 							</button>
 						</Tooltip>
 					</div>
+				{/if}
 				{/if}
 
 				<div
@@ -239,6 +242,8 @@
 								}
 							}}
 						>
+							<!-- 注释掉汉堡右上角头像图标 -->
+							{#if false}
 							<div
 								class="select-none flex rounded-xl p-1.5 w-full hover:bg-gray-50 dark:hover:bg-gray-850 transition"
 							>
@@ -252,6 +257,7 @@
 									/>
 								</div>
 							</div>
+							{/if}
 						</UserMenu>
 					{/if}
 				</div>

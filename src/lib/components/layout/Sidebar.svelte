@@ -676,6 +676,8 @@
 	const isWindows = /Windows/i.test(navigator.userAgent);
 </script>
 
+<!-- 注释掉左侧弹出栏 -->
+{#if false}
 <ArchivedChatsModal
 	bind:show={$showArchivedChats}
 	onUpdate={async () => {
@@ -767,6 +769,7 @@
 		newChatHandler();
 	}}
 />
+{/if}
 
 <svelte:window
 	on:mousemove={(e) => {
@@ -777,6 +780,8 @@
 		resizeEndHandler();
 	}}
 />
+
+{#if false}
 
 {#if !$mobile && !$showSidebar}
 	<div
@@ -1651,4 +1656,5 @@
 			/>
 		</div>
 	{/if}
+{/if}
 {/if}
